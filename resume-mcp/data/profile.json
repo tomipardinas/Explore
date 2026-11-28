@@ -1,0 +1,96 @@
+{
+  "_note": "PLACEHOLDER DATA. Replace every value with your own. Only put here what you're happy for any agent to read.",
+  "basics": {
+    "name": "Alex Placeholder",
+    "headline": "Senior Product Manager, AI & Data Platforms",
+    "location": "Buenos Aires, Argentina",
+    "summary": "Product manager with 7+ years shipping data and ML products. Led a team that took an LLM-powered support assistant from prototype to 2M monthly conversations. Comfortable going deep with engineers on architecture and with execs on strategy.",
+    "yearsOfExperience": 7,
+    "links": {
+      "linkedin": "https://www.linkedin.com/in/your-handle",
+      "github": "https://github.com/your-handle",
+      "website": "https://your-site.example"
+    },
+    "preferredContact": "Ask through LinkedIn first"
+  },
+  "workAuthorization": {
+    "requiresSponsorship": false,
+    "statement": "Does not require visa sponsorship.",
+    "openToRemote": true,
+    "openToRelocation": false,
+    "timezones": ["UTC-3"]
+  },
+  "targetRoles": ["Senior Product Manager", "Group Product Manager", "AI Product Lead"],
+  "experience": [
+    {
+      "company": "Acme Analytics",
+      "title": "Senior Product Manager, AI Platform",
+      "start": "2023-03",
+      "end": null,
+      "location": "Remote",
+      "highlights": [
+        "Launched an LLM support assistant that now handles 2M conversations a month and cut ticket volume 35%.",
+        "Built the evaluation pipeline (offline evals plus human review) that became the company standard for shipping AI features.",
+        "Managed a roadmap across 3 engineering squads (18 engineers) and one data science pod."
+      ],
+      "skills": ["LLMs", "evaluation", "RAG", "roadmapping", "stakeholder management", "Python", "SQL"]
+    },
+    {
+      "company": "Northwind Payments",
+      "title": "Product Manager, Risk & Fraud",
+      "start": "2020-06",
+      "end": "2023-02",
+      "location": "Buenos Aires",
+      "highlights": [
+        "Shipped a real-time fraud scoring model that reduced chargebacks 22% while keeping false declines flat.",
+        "Defined experimentation framework for model rollouts (shadow mode, A/B, staged ramp).",
+        "Partnered with compliance to launch in 2 new LATAM markets."
+      ],
+      "skills": ["machine learning", "fraud", "payments", "A/B testing", "SQL", "compliance"]
+    },
+    {
+      "company": "Contoso Labs",
+      "title": "Associate Product Manager",
+      "start": "2018-08",
+      "end": "2020-05",
+      "location": "Buenos Aires",
+      "highlights": [
+        "Owned onboarding funnel for a B2B SaaS dashboard; lifted activation from 31% to 44%.",
+        "Ran 40+ customer interviews and turned them into the first product research repository."
+      ],
+      "skills": ["user research", "onboarding", "analytics", "B2B SaaS"]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Resume MCP",
+      "description": "This server: lets recruiter agents query my professional profile over the Model Context Protocol.",
+      "url": "https://github.com/your-handle/resume-mcp",
+      "skills": ["MCP", "TypeScript", "agents"]
+    },
+    {
+      "name": "Satellite anatomy explorer",
+      "description": "Interactive visual explainers of satellite structure and cluster formations.",
+      "url": null,
+      "skills": ["data visualization", "HTML", "SVG"]
+    }
+  ],
+  "skills": {
+    "product": ["product strategy", "roadmapping", "user research", "A/B testing", "pricing", "stakeholder management"],
+    "ai_data": ["LLMs", "RAG", "evaluation", "machine learning", "fraud", "analytics"],
+    "technical": ["SQL", "Python", "TypeScript", "MCP", "APIs"],
+    "domains": ["payments", "B2B SaaS", "customer support", "compliance"]
+  },
+  "education": [
+    {
+      "institution": "Universidad Placeholder",
+      "degree": "B.Sc. Industrial Engineering",
+      "start": "2012",
+      "end": "2017"
+    }
+  ],
+  "languages": [
+    { "language": "Spanish", "level": "Native" },
+    { "language": "English", "level": "Full professional" }
+  ]
+}
