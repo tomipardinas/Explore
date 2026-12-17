@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PM Job Hunt Kit for Claude: 7 skills that run your product manager job search</title>
+<meta name="description" content="Seven Claude skills for product managers: decode job posts, tailor your resume, write outreach that gets replies, build interview stories, run mock interviews, negotiate offers and review your pipeline. One skill free.">
+<meta property="og:title" content="PM Job Hunt Kit for Claude">
+<meta property="og:description" content="Seven Claude skills that run your product manager job search. One is free.">
+<meta property="og:type" content="website">
+<style>
+  :root { --ink:#15171a; --mute:#5b6168; --line:#e4e2dc; --bg:#faf8f3; --card:#fff; --accent:#c2410c; --accent-ink:#fff; --soft:#f3efe6; }
+  @media (prefers-color-scheme: dark) {
+    :root { --ink:#eceae4; --mute:#a0a39f; --line:#2d2f31; --bg:#131415; --card:#1b1c1e; --accent:#f97316; --accent-ink:#1a0d04; --soft:#1f2022; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 22px; }
+  header { padding: 72px 0 40px; }
+  .tag { display:inline-block; font-size:13px; letter-spacing:.06em; text-transform:uppercase; color:var(--accent); font-weight:600; margin-bottom:18px; }
+  h1 { font: 700 clamp(34px, 6vw, 54px)/1.08 ui-serif, Georgia, "Times New Roman", serif; letter-spacing:-.02em; margin:0 0 18px; }
+  h2 { font: 700 28px/1.2 ui-serif, Georgia, serif; letter-spacing:-.01em; margin: 0 0 8px; }
+  .lede { font-size: 20px; color: var(--mute); max-width: 640px; margin: 0 0 30px; }
+  .cta { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+  .btn { display:inline-block; padding:14px 22px; border-radius:10px; font-weight:600; text-decoration:none; border:1px solid var(--line); color:var(--ink); background:var(--card); }
+  .btn.primary { background:var(--accent); color:var(--accent-ink); border-color:var(--accent); }
+  .btn:hover { filter:brightness(1.06); }
+  .fine { font-size:14px; color:var(--mute); margin-top:14px; }
+  section { padding: 44px 0; border-top:1px solid var(--line); }
+  .sub { color:var(--mute); margin:0 0 26px; }
+  .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px; }
+  .card h3 { margin:0 0 4px; font-size:17px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  .card .when { font-size:13px; color:var(--accent); font-weight:600; text-transform:uppercase; letter-spacing:.05em; }
+  .card p { margin:8px 0 0; color:var(--mute); font-size:15.5px; }
+  .free { border-color: var(--accent); }
+  .pill { font: 600 11px/1 ui-sans-serif, system-ui; background:var(--accent); color:var(--accent-ink); padding:4px 7px; border-radius:99px; margin-left:8px; vertical-align:middle; letter-spacing:.04em; }
+  .demo { background:var(--soft); border:1px solid var(--line); border-radius:14px; padding:22px; font-size:15.5px; }
+  .demo .you { color:var(--mute); font-style:italic; margin:0 0 14px; }
+  .demo b { color:var(--ink); }
+  .demo ol { margin:0; padding-left:20px; }
+  .demo li { margin-bottom:8px; }
+  .steps { counter-reset:s; list-style:none; padding:0; margin:0; display:grid; gap:12px; }
+  .steps li { counter-increment:s; padding-left:44px; position:relative; }
+  .steps li::before { content:counter(s); position:absolute; left:0; top:0; width:30px; height:30px; border-radius:50%; background:var(--ink); color:var(--bg); font-weight:700; font-size:14px; display:grid; place-items:center; }
+  details { border-bottom:1px solid var(--line); padding:14px 0; }
+  summary { cursor:pointer; font-weight:600; }
+  details p { color:var(--mute); margin:10px 0 0; }
+  .price { text-align:center; }
+  .price .num { font: 700 56px/1 ui-serif, Georgia, serif; }
+  .price .cta { justify-content:center; margin-top:22px; }
+  footer { padding:36px 0 60px; color:var(--mute); font-size:14px; border-top:1px solid var(--line); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="tag">For product managers using Claude</span>
+    <h1>Seven Claude skills that run your PM job search.</h1>
+    <p class="lede">Decode the job post, tailor the resume, get the reply, tell the story, pass the mock, negotiate the offer. Install once and Claude knows how to do each one properly.</p>
+    <div class="cta">
+      <a class="btn primary" data-buy href="#get">Get the kit for $9</a>
+      <a class="btn" href="jd-decoder.zip" download>Try one skill free</a>
+    </div>
+    <p class="fine">Works in the Claude apps and Claude Code. Plain text files you can read and edit.</p>
+  </header>
+
+  <section>
+    <h2>What is in the kit</h2>
+    <p class="sub">One skill for each stage of the search. They hand off to each other.</p>
+    <div class="grid">
+      <div class="card free"><div class="when">You found a role</div><h3>jd-decoder <span class="pill">FREE</span></h3><p>The real problem behind the post, the level, the two or three true screens, your gaps, and an honest apply or skip.</p></div>
+      <div class="card"><div class="when">You decided to apply</div><h3>resume-tailor</h3><p>Reorders and rewrites for the six second scan, result first, in the post's own words. Never invents a fact, and logs every change.</p></div>
+      <div class="card"><div class="when">You want a reply</div><h3>outreach-note</h3><p>Notes under 110 words built on a specific hook about their product, with a small ask and a follow up that adds something.</p></div>
+      <div class="card"><div class="when">Interviews are coming</div><h3>story-bank</h3><p>Interviews you, then shapes eight ninety second stories and maps them to the questions they answer.</p></div>
+      <div class="card"><div class="when">You need reps</div><h3>mock-interviewer</h3><p>Product sense, execution, strategy, AI product or behavioral. One question at a time, real pushback, then a scored debrief.</p></div>
+      <div class="card"><div class="when">An offer is near</div><h3>offer-negotiator</h3><p>Your walk away, target and ask, the script for the call, the email, and replies to "that is the top of our band".</p></div>
+      <div class="card"><div class="when">Every Friday</div><h3>pipeline-review</h3><p>Treats your search as a funnel, finds the stage that leaks, and writes a plan for next week you can finish.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>What it feels like</h2>
+    <p class="sub">The free skill, on a real kind of request. The structure below is what jd-decoder is instructed to return; the content is illustrative.</p>
+    <div class="demo">
+      <p class="you">You: "Here is a Senior PM, AI Platform post and my resume. Should I apply?"</p>
+      <ol>
+        <li><b>The real job.</b> They need someone to make model quality measurable before launch, because the post mentions evaluation three times and shipping once.</li>
+        <li><b>Level and shape.</b> Senior, platform. "Internal customers" and "own the roadmap for".</li>
+        <li><b>Hard screens.</b> Shipped an ML feature: met. Platform experience: partly. SQL: met.</li>
+        <li><b>What the hiring manager is afraid of.</b> A PM who writes specs about AI but cannot say when a model is good enough.</li>
+        <li><b>Your angle.</b> One sentence you can say out loud in the first call.</li>
+        <li><b>Gaps.</b> Up to three, each with a bridge or an honest "this will cost you".</li>
+        <li><b>Call.</b> Apply with a referral only.</li>
+        <li><b>Five questions they will likely ask.</b></li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <h2>How it works</h2>
+    <p class="sub">A skill is a short instruction file. Claude reads it on its own when your request matches.</p>
+    <ol class="steps">
+      <li><b>Download</b> the zip. You get seven skill folders, seven ready to upload zips and a one page guide.</li>
+      <li><b>Install</b> in the Claude app under Settings, Skills, or copy the folders into <code>~/.claude/skills</code> for Claude Code. About two minutes.</li>
+      <li><b>Ask naturally.</b> "Decode this post." "Run a product sense mock." No prompts to remember.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Questions</h2>
+    <details><summary>Do I need a paid Claude plan?</summary><p>You need a Claude plan or app version that supports skills. If yours does not, every skill is readable text that you can paste at the start of a chat in Claude or another assistant.</p></details>
+    <details><summary>Is this only for AI product managers?</summary><p>No. It is written for product managers at any level. The mock interviewer includes an AI product round because many roles now ask for one.</p></details>
+    <details><summary>Will it make things up on my resume?</summary><p>No. Every skill is instructed to use only facts you provide, to flag any strengthened wording for you to confirm, and never to invent numbers or competing offers.</p></details>
+    <details><summary>Does it guarantee interviews or an offer?</summary><p>No, and nothing honest can. It makes each application sharper and each practice session count. Outcomes depend on your background and the market.</p></details>
+    <details><summary>Refunds?</summary><p>If it is not useful, reply to your receipt within 14 days for a refund.</p></details>
+  </section>
+
+  <section class="price" id="get">
+    <h2>The whole kit</h2>
+    <p class="sub">Seven skills, one payment, yours to edit.</p>
+    <div class="num">$9</div>
+    <div class="cta">
+      <a class="btn primary" data-buy href="#get">Get the kit</a>
+      <a class="btn" href="jd-decoder.zip" download>Start with the free skill</a>
+    </div>
+    <p class="fine" id="soon" hidden>The full kit goes on sale this week. The free skill is available now.</p>
+  </section>
+
+  <footer>
+    An independent product. Not affiliated with or endorsed by Anthropic. Claude is a trademark of Anthropic.
+  </footer>
+</div>
+<script>
+  // Set this to the checkout link once the product is listed.
+  var BUY_URL = "";
+  document.querySelectorAll("[data-buy]").forEach(function (a) {
+    if (BUY_URL) { a.href = BUY_URL; a.target = "_blank"; a.rel = "noopener"; }
+    else { a.textContent = "Full kit: on sale this week"; }
+  });
+  if (!BUY_URL) document.getElementById("soon").hidden = false;
+</script>
+</body>
+</html>
