@@ -37,7 +37,7 @@ Posts typically have two or three true hard screens. Name them.
 
 ## Output
 
-Use exactly these sections, in this order. Keep the whole thing under 450 words.
+Use exactly these sections, in this order. Keep the whole thing under 500 words.
 
 1. **The real job**: one sentence, then two bullets of evidence quoted from the post.
 2. **Level and shape**: for example "Senior, grower", with the phrases that gave it away.
@@ -47,6 +47,7 @@ Use exactly these sections, in this order. Keep the whole thing under 450 words.
 6. **Gaps and how to handle them**: at most three. For each, either a bridge ("closest thing I have done is ___") or an honest "this one will cost you, do not hide it".
 7. **Call**: Apply now / Apply with a referral only / Skip. One line of reasoning. Be willing to say Skip.
 8. **Five questions they will likely ask**: derived from this post, not generic.
+9. **AI screen** (only when the role involves AI or the post mentions models, LLMs, agents or evals): which of these the post actually asks for, quoted: evaluating quality, designing for errors, technical fluency, data, prototyping. For each, the user's evidence (direct, adjacent or none) and the one artifact that would close the biggest gap this week, such as an eval plan or a one page teardown of their feature.
 
 ## Rules
 
