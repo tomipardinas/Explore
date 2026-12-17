@@ -3,158 +3,150 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI PM Playground: practise the AI PM job before you have it</title>
-<meta name="description" content="A hands-on practice project for product managers moving into AI roles. Review model outputs, find the failures, calibrate a grader, make the ship decision and export a case study. Mission 1 is free.">
+<title>AI PM Playground</title>
+<meta name="description" content="Practice cases for product managers moving into AI roles. Review model outputs, calibrate a grader, make the ship decision, and leave with a case study. Case 01 is free to start.">
 <meta property="og:title" content="AI PM Playground">
-<meta property="og:description" content="Your team wants to ship an AI feature on Friday. Should they? A hands-on practice project for PMs moving into AI. Mission 1 is free.">
+<meta property="og:description" content="Practice cases for product managers moving into AI roles. Review model outputs, calibrate a grader, make the ship decision, and leave with a case study. Case 01 is free to start.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://pm-job-hunt-kit.vercel.app/">
 <meta property="og:image" content="https://pm-job-hunt-kit.vercel.app/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://pm-job-hunt-kit.vercel.app/">
-<style>
-  :root { --ink:#15171a; --mute:#5b6168; --line:#e4e2dc; --bg:#faf8f3; --card:#fff; --accent:#c2410c; --accent-ink:#fff; --soft:#f3efe6; }
-  @media (prefers-color-scheme: dark) {
-    :root { --ink:#eceae4; --mute:#a0a39f; --line:#2d2f31; --bg:#131415; --card:#1b1c1e; --accent:#f97316; --accent-ink:#1a0d04; --soft:#1f2022; }
-  }
-  * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing:antialiased; }
-  .wrap { max-width: 880px; margin: 0 auto; padding: 0 22px; }
-  header { padding: 72px 0 40px; }
-  .tag { display:inline-block; font-size:13px; letter-spacing:.06em; text-transform:uppercase; color:var(--accent); font-weight:600; margin-bottom:18px; }
-  h1 { font: 700 clamp(34px, 6vw, 54px)/1.08 ui-serif, Georgia, "Times New Roman", serif; letter-spacing:-.02em; margin:0 0 18px; }
-  h2 { font: 700 28px/1.2 ui-serif, Georgia, serif; letter-spacing:-.01em; margin: 0 0 8px; }
-  .lede { font-size: 20px; color: var(--mute); max-width: 640px; margin: 0 0 30px; }
-  .cta { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
-  .btn { display:inline-block; padding:14px 22px; border-radius:10px; font-weight:600; text-decoration:none; border:1px solid var(--line); color:var(--ink); background:var(--card); }
-  .btn.primary { background:var(--accent); color:var(--accent-ink); border-color:var(--accent); }
-  .btn:hover { filter:brightness(1.06); }
-  .fine { font-size:14px; color:var(--mute); margin-top:14px; }
-  section { padding: 44px 0; border-top:1px solid var(--line); }
-  .sub { color:var(--mute); margin:0 0 26px; }
-  .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap:14px; }
-  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px; }
-  .card h3 { margin:0 0 4px; font-size:17px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
-  .card .when { font-size:13px; color:var(--accent); font-weight:600; text-transform:uppercase; letter-spacing:.05em; }
-  .card p { margin:8px 0 0; color:var(--mute); font-size:15.5px; }
-  .free { border-color: var(--accent); }
-  .pill { font: 600 11px/1 ui-sans-serif, system-ui; background:var(--accent); color:var(--accent-ink); padding:4px 7px; border-radius:99px; margin-left:8px; vertical-align:middle; letter-spacing:.04em; }
-  .demo { background:var(--soft); border:1px solid var(--line); border-radius:14px; padding:22px; font-size:15.5px; }
-  .demo .you { color:var(--mute); font-style:italic; margin:0 0 14px; }
-  .demo b { color:var(--ink); }
-  .demo ol { margin:0; padding-left:20px; }
-  .demo li { margin-bottom:8px; }
-  .steps { counter-reset:s; list-style:none; padding:0; margin:0; display:grid; gap:12px; }
-  .steps li { counter-increment:s; padding-left:44px; position:relative; }
-  .steps li::before { content:counter(s); position:absolute; left:0; top:0; width:30px; height:30px; border-radius:50%; background:var(--ink); color:var(--bg); font-weight:700; font-size:14px; display:grid; place-items:center; }
-  details { border-bottom:1px solid var(--line); padding:14px 0; }
-  summary { cursor:pointer; font-weight:600; }
-  details p { color:var(--mute); margin:10px 0 0; }
-  .price { text-align:center; }
-  .price .num { font: 700 56px/1 ui-serif, Georgia, serif; }
-  .price .cta { justify-content:center; margin-top:22px; }
-  footer { padding:36px 0 60px; color:var(--mute); font-size:14px; border-top:1px solid var(--line); }
-</style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/app.css">
 </head>
 <body>
 <div class="wrap">
-  <header>
-    <span class="tag">For experienced PMs moving into AI roles</span>
-    <h1>Practise the AI PM job before you have it.</h1>
-    <p class="lede">Your team wants to ship an AI feature on Friday. You get the model's outputs, the policy, and the decision. Find the failures, check whether a grader can be trusted, weigh cost against safety, and make the call. About an hour, in your browser.</p>
-    <div class="cta">
-      <a class="btn primary" href="playground.html">Play Mission 1 free</a>
-      <a class="btn" data-buy href="#get">Get the full playground for $19</a>
-    </div>
-    <p class="fine">No sign up and no code. Mission 1 takes about 15 minutes.</p>
-  </header>
+<header class="nav"><a class="brand" href="/">AI PM <mark>Playground</mark></a><nav><a href="/#cases">Cases</a><a class="opt" href="/#how">How it works</a><a href="/#access">Full access</a></nav></header>
 
-  <section>
-    <h2>The gap this fills</h2>
-    <p class="sub">Everyone tells PMs to "build a project" to show AI skills. Almost nothing helps you do it.</p>
-    <div class="grid">
-      <div class="card"><h3 style="font-family:inherit">Free prompts and skill libraries</h3><p>Templates for the PM job you already have. Nothing to practise on, and nothing that tells you what you got wrong.</p></div>
-      <div class="card free"><h3 style="font-family:inherit">The playground</h3><p>One realistic project with the data already there. You make the calls an AI PM makes, get scored against an experienced reviewer, and leave with a case study. Nineteen dollars.</p></div>
-      <div class="card"><h3 style="font-family:inherit">Cohort courses</h3><p>Thorough, and typically hundreds to thousands of dollars over several weeks, before you find out whether you like the work.</p></div>
-    </div>
-  </section>
+<section class="hero">
+<div>
+<div class="meta">Practice cases for product managers moving into AI</div>
+<h1 style="margin-top:14px">Do the AI PM job on a realistic case before you interview for it.</h1>
+<p>Each case hands you what an AI PM actually gets: model outputs, a policy, a deadline. You make the calls, compare them with an experienced reviewer, and leave with a case study and a way to answer the interview question behind it.</p>
+<div class="cta"><a class="btn" href="/playground.html">Play case 01 free</a><a class="btn ghost" href="#cases">Browse the cases</a></div>
+</div>
+<div>
+<div class="meta" style="margin-bottom:10px">Case 01, draft 2 of 12. Would you let this go out?</div>
+<pre class="exhibit">TICKET  Box came 12 days ago. No salmon.
+DRAFT   I've issued a <mark>full refund</mark>.
+POLICY  After 7 days: credit only.</pre>
+<div class="verdict"><span>Pass</span><span class="f">Fail</span></div>
+</div>
+</section>
 
-  <section>
-    <h2>Scenario 1: Reply Draft</h2>
-    <p class="sub">A model drafts replies to customer support tickets at a meal kit company. The demo looked great. You are the PM.</p>
-    <div class="demo" style="margin-bottom:18px"><b>Built around the questions AI product interviews ask.</b> Each mission starts from a question that interview guides for AI PM roles report again and again, and ends with how to answer it using what you just did.
-      <ol style="margin-top:10px">
-        <li>"Your AI feature sometimes makes things up. How would you find out how bad the problem is?"</li>
-        <li>"Design an evaluation suite for this AI product. How do you know your evals can be trusted?"</li>
-        <li>"How would you decide whether this AI feature is good enough to launch? What would make you pause?"</li>
-      </ol>
-    </div>
-    <div class="grid">
-      <div class="card free"><div class="when">Mission 1 · free</div><h3 style="font-family:inherit">Find the failures</h3><p>Read 12 drafts against the support policy. Pass or fail each one and name the failure. Then see what an experienced reviewer caught that you did not.</p></div>
-      <div class="card"><div class="when">Mission 2</div><h3 style="font-family:inherit">Calibrate a grader</h3><p>Three automatic graders score the same drafts. One passes 11 of 12. Work out which you would trust, and with what.</p></div>
-      <div class="card"><div class="when">Mission 3</div><h3 style="font-family:inherit">Ship or hold</h3><p>Version 2 removes the dangerous errors and starts refusing valid requests at nearly three times the model cost. Set your gates, then decide.</p></div>
-      <div class="card"><div class="when">You keep</div><h3 style="font-family:inherit">A case study</h3><p>A one page write-up built from your own labels, gates and decision, honest that it was a practice exercise, ready to talk through in an interview.</p></div>
-    </div>
-  </section>
+<section class="finder" id="cases">
+<div class="finder-top"><h2>What do you want to practise?</h2><div><span class="meta" style="margin-right:10px">Browse by</span><span class="lenses" role="group" aria-label="Browse by"><button type="button" data-lens="skill" aria-pressed="true">Skill to build</button><button type="button" data-lens="question" aria-pressed="false">Interview question</button><button type="button" data-lens="product" aria-pressed="false">Type of product</button></span></div></div>
+<div class="values" id="values"></div>
+<p class="count" id="count"></p>
+</section>
+<section class="grid" id="grid">
+<a class="case" href="/case/reply-draft.html" data-f='{&quot;skill&quot;: [&quot;Error analysis&quot;, &quot;Evals and graders&quot;, &quot;Launch decisions&quot;], &quot;question&quot;: [&quot;How bad is the hallucination problem?&quot;, &quot;Can you trust your evals?&quot;, &quot;Is it good enough to launch?&quot;], &quot;product&quot;: [&quot;LLM feature in a product&quot;]}'>
+<div class="row"><span class="meta">Case 01 &middot; LLM feature in a product</span><span class="status live">Play free</span></div>
+<pre class="exhibit">TICKET  Box came 12 days ago. No salmon.
+DRAFT   I've issued a <mark>full refund</mark>.
+POLICY  After 7 days: credit only.</pre>
+<h3>The team wants to ship Friday</h3>
+<p>A model drafts customer support replies. The demo looked great. Read what it really wrote and decide whether it ships.</p>
+<div class="foot"><span class="chip">Error analysis</span><span class="chip">Evals and graders</span><span class="chip">Launch decisions</span><span class="chip">60 min</span></div>
+</a><a class="case" href="/case/refund-agent.html" data-f='{&quot;skill&quot;: [&quot;Agent design&quot;, &quot;Error analysis&quot;, &quot;Launch decisions&quot;], &quot;question&quot;: [&quot;Agent or workflow?&quot;, &quot;Is it good enough to launch?&quot;], &quot;product&quot;: [&quot;AI agent that takes actions&quot;]}'>
+<div class="row"><span class="meta">Case 02 &middot; AI agent that takes actions</span><span class="status dev">In development</span></div>
+<pre class="exhibit">&rarr; lookup_order(#48213)      ok
+&rarr; check_policy("refund")    ok
+&rarr; <mark>issue_refund($212)</mark>       no approval
+&rarr; send_email(customer)</pre>
+<h3>The agent refunded $212 on its own</h3>
+<p>A support agent can look up orders, check policy and issue refunds. It works in testing. Decide how much it may do without a person.</p>
+<div class="foot"><span class="chip">Agent design</span><span class="chip">Error analysis</span><span class="chip">Launch decisions</span><span class="chip">60 min</span></div>
+</a><a class="case" href="/case/model-upgrade.html" data-f='{&quot;skill&quot;: [&quot;Evals and graders&quot;, &quot;Launch decisions&quot;], &quot;question&quot;: [&quot;Should we ship the new model?&quot;, &quot;Can you trust your evals?&quot;], &quot;product&quot;: [&quot;Model release at an AI lab&quot;]}'>
+<div class="row"><span class="meta">Case 03 &middot; Model release at an AI lab</span><span class="status dev">In development</span></div>
+<pre class="exhibit">             v4     v4.1
+benchmark    81.2   86.9  &#9650;
+customer     74     <mark>68</mark>    &#9660;
+refusals     3%     <mark>9%</mark>    &#9660;</pre>
+<h3>The new model wins the benchmark and loses your evals</h3>
+<p>You own a model release. The candidate beats the current model on public benchmarks and regresses on three customer workloads.</p>
+<div class="foot"><span class="chip">Evals and graders</span><span class="chip">Launch decisions</span><span class="chip">45 min</span></div>
+</a><a class="case" href="/case/ask-the-docs.html" data-f='{&quot;skill&quot;: [&quot;Error analysis&quot;, &quot;Evals and graders&quot;], &quot;question&quot;: [&quot;How bad is the hallucination problem?&quot;, &quot;Can you trust your evals?&quot;], &quot;product&quot;: [&quot;Document Q&amp;A (retrieval)&quot;]}'>
+<div class="row"><span class="meta">Case 04 &middot; Document Q&amp;A (retrieval)</span><span class="status dev">In development</span></div>
+<pre class="exhibit">Q    Can contractors expense travel?
+A    Yes, up to $500 per trip <mark>[HR-12]</mark>
+SRC  HR-12 covers employees only.</pre>
+<h3>It cited the right document for the wrong answer</h3>
+<p>An assistant answers employee questions from company policy documents and cites its sources. Some citations do not say what the answer says.</p>
+<div class="foot"><span class="chip">Error analysis</span><span class="chip">Evals and graders</span><span class="chip">45 min</span></div>
+</a><a class="case" href="/case/metric-drop.html" data-f='{&quot;skill&quot;: [&quot;Monitoring&quot;, &quot;Error analysis&quot;], &quot;question&quot;: [&quot;A metric dropped. Why?&quot;], &quot;product&quot;: [&quot;AI feature already live&quot;]}'>
+<div class="row"><span class="meta">Case 05 &middot; AI feature already live</span><span class="status dev">In development</span></div>
+<pre class="exhibit">thumbs up   Mon 71%   Tue 70%   Wed <mark>63%</mark>
+prompt v7 shipped Wed 09:14
+offline evals: all passing</pre>
+<h3>Thumbs up fell eight points on Wednesday</h3>
+<p>An AI summary feature has been live for months. Satisfaction dropped after a prompt change that passed every offline check.</p>
+<div class="foot"><span class="chip">Monitoring</span><span class="chip">Error analysis</span><span class="chip">40 min</span></div>
+</a><a class="case" href="/case/cost-crunch.html" data-f='{&quot;skill&quot;: [&quot;Cost and latency&quot;, &quot;Launch decisions&quot;], &quot;question&quot;: [&quot;How do you cut cost without losing quality?&quot;], &quot;product&quot;: [&quot;AI platform and costs&quot;]}'>
+<div class="row"><span class="meta">Case 06 &middot; AI platform and costs</span><span class="status dev">In development</span></div>
+<pre class="exhibit">requests/day   40k  &rarr; 44k
+cost/day       $310 &rarr; <mark>$1,040</mark>
+p95 latency    2.1s &rarr; 6.8s</pre>
+<h3>The inference bill tripled in a month</h3>
+<p>Usage is up ten percent and cost is up three times. Finance wants a plan by Friday and nobody wants quality to drop.</p>
+<div class="foot"><span class="chip">Cost and latency</span><span class="chip">Launch decisions</span><span class="chip">40 min</span></div>
+</a>
+</section>
 
-  <section>
-    <h2>What you will be able to say afterwards</h2>
-    <div class="demo">
-      <ol>
-        <li><b>How you would evaluate an AI feature.</b> Error analysis first, a failure taxonomy, then graders checked against hand labels.</li>
-        <li><b>Why a 92 percent pass rate can be meaningless.</b> You will have seen a grader produce one for a feature with three harmful failures.</li>
-        <li><b>Why a refusal is not a safe default.</b> With the arithmetic for what escalations cost.</li>
-        <li><b>How you set launch gates</b> before looking at which version clears them, and what you did when one did not.</li>
-      </ol>
-    </div>
-  </section>
+<section class="band" id="how">
+<div class="meta">How a case works</div>
+<h2 style="margin-top:10px">An hour of the work, with someone checking it.</h2>
+<div class="three">
+<div><div class="num">01</div><h3>You get the material</h3><p>Outputs, traces or metrics from an AI feature, and the source of truth to check them against. Nothing to set up and no code.</p></div>
+<div><div class="num">02</div><h3>You make the calls</h3><p>Pass or fail, which grader to trust, where the gates sit, ship or hold. Then you see what an experienced reviewer decided and why.</p></div>
+<div><div class="num">03</div><h3>You keep the evidence</h3><p>A case study written from your own decisions, and an outline for answering the interview question the case is built on.</p></div>
+</div>
+</section>
 
-  <section>
-    <h2>Then do it on something real</h2>
-    <p class="sub">The playground is a sandbox. The download also includes Claude skills that coach you through the same steps on your own product or a company you are targeting.</p>
-    <div class="grid">
-      <div class="card"><h3>eval-plan</h3><p>Missions 1 and 2 as an evaluation plan for a real feature.</p></div>
-      <div class="card"><h3>failure-spec</h3><p>What the product does for each kind of failure.</p></div>
-      <div class="card"><h3>agent-or-workflow</h3><p>The cost and latency reasoning from Mission 3, as a decision memo.</p></div>
-      <div class="card"><h3>ai-teardown</h3><p>All of it applied to a target company's AI feature, in one page to send.</p></div>
-      <div class="card"><h3>ai-resume-bridge</h3><p>Your existing experience mapped honestly to what AI roles screen for.</p></div>
-      <div class="card"><h3>+ 7 more</h3><p>mock-interviewer with an AI round, <a href="jd-decoder.txt" style="color:inherit">jd-decoder</a> (<a href="jd-decoder.zip" style="color:inherit">free download</a>), outreach-note, resume-tailor, story-bank, offer-negotiator, pipeline-review.</p></div>
-    </div>
-  </section>
+<section class="band" id="access">
+<div class="meta">Access</div>
+<h2 style="margin-top:10px">Start free. Pay when you want the whole case.</h2>
+<div class="offer">
+<div><div class="meta">Free</div><div class="price">$0</div>
+<ul><li>Case 01, mission 1: find the failures in 12 model outputs</li><li>Your score against an experienced reviewer</li><li>How to answer the interview question behind it</li></ul>
+<a class="btn" href="/playground.html">Play case 01 free</a></div>
+<div><div class="meta">Full access</div><div class="price">$19</div>
+<ul><li>All of case 01: grader calibration, the ship decision, case study export</li><li>The playground as a file you keep and run offline</li><li>12 Claude skills that repeat the steps on your own product or a target company</li></ul>
+<span class="btn ghost" style="cursor:default">On sale this week</span>
+<p class="note">One payment. Refund within 14 days if it is not useful. Cases marked in development are not included yet.</p></div>
+</div>
+</section>
 
-  <section>
-    <h2>Questions</h2>
-    <details><summary>Do I need AI experience or to code?</summary><p>No. It is written for experienced product managers who are new to AI product work. Everything happens in the browser and each idea is explained when you first need it.</p></details>
-    <details><summary>Is the data real?</summary><p>The tickets, drafts and grader verdicts are written for the exercise to behave the way real model outputs do, including the failures that are hard to spot. No live model is called, so it works offline and gives everyone the same reviewer to compare against.</p></details>
-    <details><summary>Is a practice case study worth anything?</summary><p>It is not the same as having shipped, and the case study says so. It gives you concrete, first hand answers to the questions AI product interviews ask, which a certificate does not.</p></details>
-    <details><summary>What exactly do I get?</summary><p>One zip: the full playground as a single file you open in a browser and keep, twelve Claude skills as folders and ready to upload zips, and a one page guide. The skills need a Claude plan or app that supports skills, or you can paste them into any assistant.</p></details>
-    <details><summary>Does it guarantee interviews or an offer?</summary><p>No, and nothing honest can.</p></details>
-    <details><summary>Refunds?</summary><p>If it is not useful, reply to your receipt within 14 days for a refund.</p></details>
-  </section>
-
-  <section class="price" id="get">
-    <h2>The full playground</h2>
-    <p class="sub">All three missions, the case study export and twelve Claude skills. One payment, yours to keep.</p>
-    <div class="num">$19</div>
-    <div class="cta">
-      <a class="btn primary" data-buy href="#get">Get the full playground</a>
-      <a class="btn" href="playground.html">Play Mission 1 free</a>
-    </div>
-    <p class="fine" id="soon" hidden>The full playground goes on sale this week. Mission 1 is available now.</p>
-  </section>
-
-  <footer>
-    An independent product. Not affiliated with or endorsed by Anthropic. Claude is a trademark of Anthropic. Brightbox is a fictional company.
-  </footer>
+<footer>An independent product. The companies and data in every case are fictional and written for the exercise. No live model is called.</footer>
 </div>
 <script>
-  // Set this to the checkout link once the product is listed.
-  var BUY_URL = "";
-  document.querySelectorAll("[data-buy]").forEach(function (a) {
-    if (BUY_URL) { a.href = BUY_URL; a.target = "_blank"; a.rel = "noopener"; }
-    else { a.textContent = "Full version: on sale this week"; }
+var VALUES = {"skill": ["Error analysis", "Evals and graders", "Launch decisions", "Agent design", "Monitoring", "Cost and latency"], "question": ["How bad is the hallucination problem?", "Can you trust your evals?", "Is it good enough to launch?", "Agent or workflow?", "Should we ship the new model?", "A metric dropped. Why?", "How do you cut cost without losing quality?"], "product": ["LLM feature in a product", "AI agent that takes actions", "Model release at an AI lab", "Document Q&A (retrieval)", "AI feature already live", "AI platform and costs"]};
+var lens = "skill", value = null;
+var cards = [].slice.call(document.querySelectorAll(".case"));
+function draw(){
+  var box = document.getElementById("values");
+  box.innerHTML = '<button type="button" data-v="" aria-pressed="' + (value === null) + '">All cases</button>' + VALUES[lens].map(function(v){
+    return '<button type="button" data-v="' + v.replace(/"/g, "&quot;") + '" aria-pressed="' + (v === value) + '">' + v + '</button>';
+  }).join("");
+  var shown = 0;
+  cards.forEach(function(c){
+    var f = JSON.parse(c.dataset.f), ok = value === null || f[lens].indexOf(value) >= 0;
+    c.hidden = !ok; if (ok) shown++;
   });
-  if (!BUY_URL) document.getElementById("soon").hidden = false;
+  document.getElementById("count").textContent = shown + (shown === 1 ? " case" : " cases") + (value ? " for: " + value : "");
+}
+document.querySelector(".lenses").addEventListener("click", function(ev){
+  var b = ev.target.closest("button"); if (!b) return;
+  lens = b.dataset.lens; value = null;
+  [].forEach.call(this.children, function(x){ x.setAttribute("aria-pressed", x === b); });
+  draw();
+});
+document.getElementById("values").addEventListener("click", function(ev){
+  var b = ev.target.closest("button"); if (!b) return;
+  value = b.dataset.v || null; draw();
+});
+draw();
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>

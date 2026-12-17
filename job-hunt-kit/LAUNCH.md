@@ -17,7 +17,7 @@ Goal: 10 USD net before 31 Dec 2026. At 19 USD on Gumroad (10% + 0.50 fee) one s
 - **Name**: AI PM Playground
 - **Type**: Digital product
 - **Price**: 19 USD
-- **File**: `ai-pm-playground-v2.zip` (in Google Drive, not in this public repo).
+- **File**: `ai-pm-playground-v3.zip` (in Google Drive, not in this public repo).
 - **URL slug**: `ai-pm-playground`
 - **Summary**: Practise the AI PM job before you have it. A hands-on project for PMs moving into AI roles.
 - **Tags**: ai product manager, evals, product management, interview prep, career change, claude
@@ -44,7 +44,7 @@ Goal: 10 USD net before 31 Dec 2026. At 19 USD on Gumroad (10% + 0.50 fee) one s
 >
 > Independent product, not affiliated with Anthropic.
 
-After publishing, the product link goes into `BUY_URL` in both `site/index.html` and `site/playground.html`.
+After publishing, the product link goes into `BUY_URL` at the top of `build.py` (then run `python3 build.py` to regenerate the site) and into `BUY_URL` in `site/playground.html`.
 
 ## 2. Posts (owner posts, edit freely)
 

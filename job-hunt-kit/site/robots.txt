@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /voted/
 Sitemap: https://pm-job-hunt-kit.vercel.app/sitemap.xml
