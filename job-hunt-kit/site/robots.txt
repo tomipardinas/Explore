@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pm-job-hunt-kit.vercel.app/sitemap.xml
