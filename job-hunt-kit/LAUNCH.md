@@ -8,6 +8,7 @@ Goal: 10 USD net before 31 Dec 2026. At 19 USD on Gumroad (10% + 0.50 fee) one s
 - **Their problem**: everyone says "build a project to show AI skills". Doing that alone is hard, and the alternatives are free templates with nothing to practise on, or courses costing hundreds to thousands of dollars.
 - **Product**: AI PM Playground. A hands-on practice project in the browser. You are the PM for an AI feature and make the calls: find the failures in real-looking outputs, calibrate a grader, set gates, ship or hold. You are scored against an experienced reviewer and export a case study. The download adds Claude skills that repeat the same steps on your own product.
 - **Free hook**: Mission 1 at https://pm-job-hunt-kit.vercel.app/playground.html
+- **Credibility**: every mission is anchored to a commonly reported AI PM interview question, with an answer outline in the debrief. Question wording is our own paraphrase of recurring themes; we do not claim a question was asked at a named company, and we do not copy any site's question bank.
 - **Do not compete on**: number of skills or templates (free libraries with hundreds exist), or on being a course.
 - **Later, if this sells**: more scenarios (an agent, a retrieval feature, a recommendation model) are the natural path to a higher priced bundle.
 
@@ -16,7 +17,7 @@ Goal: 10 USD net before 31 Dec 2026. At 19 USD on Gumroad (10% + 0.50 fee) one s
 - **Name**: AI PM Playground
 - **Type**: Digital product
 - **Price**: 19 USD
-- **File**: `ai-pm-playground.zip` (in Google Drive, not in this public repo). It supersedes `ai-pm-proof-kit.zip` and `pm-job-hunt-kit.zip`.
+- **File**: `ai-pm-playground-v2.zip` (in Google Drive, not in this public repo).
 - **URL slug**: `ai-pm-playground`
 - **Summary**: Practise the AI PM job before you have it. A hands-on project for PMs moving into AI roles.
 - **Tags**: ai product manager, evals, product management, interview prep, career change, claude
@@ -25,6 +26,8 @@ Goal: 10 USD net before 31 Dec 2026. At 19 USD on Gumroad (10% + 0.50 fee) one s
 > Your team wants to ship an AI feature on Friday. Should they?
 >
 > AI PM Playground is a practice project for experienced product managers moving into AI roles. You get a realistic AI feature, its outputs, the policy it should follow, and the decision.
+>
+> Each mission is built around a question AI product interviews ask (how bad is the hallucination problem, how do you design evals you can trust, how do you decide it is good enough to launch) and ends with how to answer it from what you just did.
 >
 > **Mission 1: Find the failures.** Review 12 drafts from a support reply model. Pass or fail each and name the failure. Then compare with an experienced reviewer.
 > **Mission 2: Calibrate a grader.** Three automatic graders score the same drafts. One passes 11 of 12. Work out which you would trust.

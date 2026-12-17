@@ -7,4 +7,4 @@ A small paid digital product for experienced product managers moving into AI rol
 - `free/jd-decoder/`: a free sample skill, also served as `site/jd-decoder.zip`.
 - `LAUNCH.md`: positioning, store listing copy, launch posts and how sales are tracked.
 
-The full playground (Missions 2 and 3 and the case study export) and the paid skills are deliberately not in this public repository. The full zip lives in the owner's Google Drive as `ai-pm-playground.zip`.
+The full playground (Missions 2 and 3 and the case study export) and the paid skills are deliberately not in this public repository. The full zip lives in the owner's Google Drive as `ai-pm-playground-v2.zip`.
