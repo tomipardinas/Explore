@@ -1,82 +1,79 @@
 # Launch kit
 
-Goal: 10 USD net before 31 Dec 2026. At 9 USD on Gumroad (10% + 0.50 fee) one sale nets about 7.60, so **two sales** reach the goal.
+Goal: 10 USD net before 31 Dec 2026. At 19 USD on Gumroad (10% + 0.50 fee) one sale nets about 16.60, so **one sale** reaches the goal.
 
-## Positioning (from research on 17 Dec 2026)
+## Positioning
 
-- **Who**: experienced product managers who are strong at product and have no AI shipping experience, applying to AI PM or AI adjacent roles.
-- **What they use today**: ChatGPT or Claude ad hoc and self taught; free PM skill and prompt libraries; cohort courses costing hundreds to thousands of dollars.
-- **The gap**: nothing cheap that leaves them with evidence. Advice from people who coach this transition is consistent: a portfolio artifact beats a certificate.
-- **Our claim**: five artifacts in a weekend, on your own feature and your target company. Show AI product skills, do not just claim them.
-- **Do not compete on**: number of skills or general PM templates. Free libraries with hundreds of skills already exist.
+- **Who**: experienced product managers, strong at product, no AI shipping experience, who want AI PM roles.
+- **Their problem**: everyone says "build a project to show AI skills". Doing that alone is hard, and the alternatives are free templates with nothing to practise on, or courses costing hundreds to thousands of dollars.
+- **Product**: AI PM Playground. A hands-on practice project in the browser. You are the PM for an AI feature and make the calls: find the failures in real-looking outputs, calibrate a grader, set gates, ship or hold. You are scored against an experienced reviewer and export a case study. The download adds Claude skills that repeat the same steps on your own product.
+- **Free hook**: Mission 1 at https://pm-job-hunt-kit.vercel.app/playground.html
+- **Do not compete on**: number of skills or templates (free libraries with hundreds exist), or on being a course.
+- **Later, if this sells**: more scenarios (an agent, a retrieval feature, a recommendation model) are the natural path to a higher priced bundle.
 
 ## 1. Gumroad listing (about 5 minutes, owner only)
 
-- **Name**: AI PM Proof Kit for Claude
+- **Name**: AI PM Playground
 - **Type**: Digital product
-- **Price**: 9 USD (optionally "pay what you want", minimum 9)
-- **File**: `ai-pm-proof-kit.zip` (in Google Drive, not in this public repo). The earlier `pm-job-hunt-kit.zip` is superseded.
-- **URL slug**: `ai-pm-proof-kit`
-- **Summary**: For experienced PMs moving into AI roles. Build the artifacts that show AI product skills.
-- **Tags**: ai product manager, claude, evals, product management, interview prep, career change
+- **Price**: 19 USD
+- **File**: `ai-pm-playground.zip` (in Google Drive, not in this public repo). It supersedes `ai-pm-proof-kit.zip` and `pm-job-hunt-kit.zip`.
+- **URL slug**: `ai-pm-playground`
+- **Summary**: Practise the AI PM job before you have it. A hands-on project for PMs moving into AI roles.
+- **Tags**: ai product manager, evals, product management, interview prep, career change, claude
 - **Description**:
 
-> You know product. AI roles now screen for things classic product work never asked of you: evaluating model quality, designing for errors, and reasoning about cost and latency with engineers.
+> Your team wants to ship an AI feature on Friday. Should they?
 >
-> A certificate does not show those. A page you wrote does.
+> AI PM Playground is a practice project for experienced product managers moving into AI roles. You get a realistic AI feature, its outputs, the policy it should follow, and the decision.
 >
-> This kit is a set of Claude skills that coach you through writing that page, on a feature you know or a company you are targeting. You learn each skill by doing it once, and you keep the artifact.
+> **Mission 1: Find the failures.** Review 12 drafts from a support reply model. Pass or fail each and name the failure. Then compare with an experienced reviewer.
+> **Mission 2: Calibrate a grader.** Three automatic graders score the same drafts. One passes 11 of 12. Work out which you would trust.
+> **Mission 3: Ship or hold.** A second version removes the dangerous errors and starts refusing valid requests at nearly three times the model cost. Set your gates and make the call.
+> **Case study.** Export a one page write-up built from your own labels, gates and decision.
 >
-> - **eval-plan**: a one to two page evaluation plan for an AI feature
-> - **failure-spec**: what the product does when the model is wrong, unsure, slow or unsafe
-> - **agent-or-workflow**: a one page decision memo with rough cost and latency arithmetic
-> - **ai-teardown**: a one page teardown of a target company's AI feature, plus a covering note
-> - **ai-resume-bridge**: your existing experience mapped honestly to what AI roles screen for
-> - **mock-interviewer**: scored practice including an AI product round
-> - **jd-decoder** and **outreach-note**: pick the right roles and get the artifact read
-> - Bonus job search skills: resume-tailor, story-bank, offer-negotiator, pipeline-review
+> Then do it on something real: the download includes twelve Claude skills, among them eval-plan, failure-spec, agent-or-workflow, ai-teardown and ai-resume-bridge, that coach you through the same steps on your own product or a company you are targeting.
 >
-> Twelve skill folders, twelve ready to upload zips and a one page guide. Works in the Claude apps (Settings, Skills) and Claude Code. No code required. Every skill is plain text you can read and edit.
+> You get one zip: the playground as a single file that runs offline in any browser, the skills, and a short guide. No code, no sign up. About an hour for the playground.
 >
-> Honest limits: an artifact shows judgment, it does not replace having shipped. The skills never invent experience or results. No outcome is guaranteed. Refund within 14 days if it is not useful.
+> Honest limits: the scenario is written for the exercise and no live model is called. A practice case study is not the same as having shipped, and it says so. No outcome is guaranteed. Refund within 14 days if it is not useful.
+>
+> Try Mission 1 free first: https://pm-job-hunt-kit.vercel.app/playground.html
 >
 > Independent product, not affiliated with Anthropic.
 
-After publishing, the product link goes into `BUY_URL` in `site/index.html`.
+After publishing, the product link goes into `BUY_URL` in both `site/index.html` and `site/playground.html`.
 
 ## 2. Posts (owner posts, edit freely)
 
 ### LinkedIn
 
-> Most PMs I know are good at product and stuck on the same line in AI job posts: "experience with evals".
+> The advice every PM gets about moving into AI is "build a project". Nobody says how.
 >
-> You cannot get that experience without the job, and a certificate does not convince anyone. What does is a page you wrote: an eval plan for a real AI feature, or a teardown of the company's own one.
+> So I built the project. It is a small simulation: your team wants to ship an AI feature on Friday, and you are the PM. You read 12 drafts the model wrote, decide which ones should never reach a customer, and then see what an experienced reviewer caught that you missed.
 >
-> So I built a set of Claude skills that coach you through writing those pages. One for an eval plan, one for a failure spec, one for the agent or workflow decision, one for a teardown of a target company's AI feature, and one that maps what you have already done to what AI roles screen for.
+> Most people pass at least one draft that is fluent, friendly and wrong. That is the whole lesson of AI product work in fifteen minutes.
 >
-> The job post decoder is free. Paste an AI PM post and your resume and it tells you which AI skills they actually ask for, where you stand, and the one artifact to build this week.
->
-> The full kit is 9 dollars. Link in the comments.
+> Mission 1 is free and runs in your browser, no sign up. Link in the comments. Tell me your score.
 
-First comment: https://pm-job-hunt-kit.vercel.app
+First comment: https://pm-job-hunt-kit.vercel.app/playground.html
 
 ### Short version (X, Threads, Bluesky)
 
-> "Experience with evals" is the line that stops good PMs from getting AI roles.
+> PMs moving into AI are told to "build a project". I built one you can play:
 >
-> Made Claude skills that coach you through writing the proof: eval plan, failure spec, agent or workflow memo, teardown of a target company's AI feature.
+> Your team wants to ship an AI feature Friday. Read 12 model outputs, catch the failures, compare with an expert reviewer.
 >
-> Job post decoder is free. Kit is $9.
-> https://pm-job-hunt-kit.vercel.app
+> Free, 15 min, no sign up. What did you score?
+> https://pm-job-hunt-kit.vercel.app/playground.html
 
 ### Communities (only where self promotion is allowed, read the rules first)
 
-Post a real artifact made with the kit, for example an eval plan for a well known AI feature, as the content. One line at the end says how it was made.
+Lead with the free mission and ask people to share their catch rate. The score is the hook.
 
 ### Direct message to five PMs who want to move into AI roles
 
-> Hey [name], I built a small Claude skill that reads an AI PM job post and your resume and tells you which AI skills they really screen for and where you stand. Free, here: https://pm-job-hunt-kit.vercel.app. Tell me if its read on your next post is right?
+> Hey [name], I made a 15 minute simulation of the part of AI PM work nobody teaches: reading model outputs and catching the failures. Free, in the browser: https://pm-job-hunt-kit.vercel.app/playground.html. Curious what you score and whether it felt useful.
 
 ## 3. Tracking
 
-Gumroad emails the account address on each sale. The daily scheduled check totals those and reads page views from Vercel Web Analytics.
+Gumroad emails the account address on each sale. The daily scheduled check totals those and reads page views from Vercel Web Analytics, including views of `/playground.html`.

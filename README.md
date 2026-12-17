@@ -12,4 +12,4 @@ Plain static HTML, no build step. Vercel serves `ai1-satellite/` as the site roo
 
 ## job-hunt-kit
 
-Landing page and free sample for the AI PM Proof Kit for Claude. See `job-hunt-kit/README.md`.
+Landing page and free mission for the AI PM Playground. See `job-hunt-kit/README.md`.
