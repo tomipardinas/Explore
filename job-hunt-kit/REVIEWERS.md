@@ -31,10 +31,49 @@ A reviewer must meet all three:
 
 ## Target list
 
-Fill in with people you can reach. Aim for five, with at least one from each group.
+Drafted 17 Dec 2026. "Interested" is inferred from public behaviour (they teach, coach or write about AI PM work); nobody has been contacted. Roles marked "check" come from memory, not a source confirmed today: verify on LinkedIn before sending.
 
-| Group | Name | Role and company | Asked | Agreed to be listed |
-|---|---|---|---|---|
-| AI lab | | | | |
-| Large technology company | | | | |
-| Startup known for product | | | | |
+### Tier 1: already teach or coach AI PM work, most likely to reply
+
+Several sell their own courses, so pitch it as a paid reviewer seat or a partnership, not a favour.
+
+| Name | Role as last known | Why them | Confirmed today |
+|---|---|---|---|
+| Marily Nika | AI product at Google; runs AI Product Academy on Maven | Largest AI PM teaching audience, Google name | Yes (Maven listing) |
+| Aman Khan | Head of Product, Arize AI | Wrote the evals guide for PMs in Lenny's Newsletter; evals are case 01 | Yes |
+| Mahesh Yadav | Former AI PM at Google, Meta, AWS, Microsoft; teaches an AI interview course | Teaches exactly this interview | Yes (Maven listing) |
+| Jennifer Liu | Former Senior Director of AI Products, Google; AI PM interview course at Product Faculty | Has run AI PM hiring at Google | Yes (vendor page) |
+| Ben Erez | Former Meta PM; co-founder, Insider Loops | Wrote an Anthropic PM interview guide and Lenny's product sense guide | Partly |
+| Miqdad Jaffer | Product lead, OpenAI; teaches at Product Faculty | AI lab name plus teaching habit | No, check |
+| Aakash Gupta | Former VP Product; coach and newsletter author | Says he coached 47 people into AI PM roles; knows what gets asked | Partly |
+
+### Tier 2: operators who write publicly about AI product work
+
+Not selling interview prep, so less conflict; ask for the 45 minute founding review.
+
+| Name | Role as last known | Why them | Confirmed today |
+|---|---|---|---|
+| Peter Yang | Product lead, Roblox; writes Behind the Craft | Large PM audience, hands-on with AI tools | No, check |
+| Tal Raviv | Product at Riverside; Lenny's contributor | Writes practical AI workflows for PMs | No, check |
+| Claire Vo | Founder, ChatPRD; former CPO | Built an AI product for PMs; has hired many PMs | No, check |
+| Polly Allen | Former principal PM, Alexa AI; AI career coaching | Hiring-side view from Amazon | No, check |
+| Hamel Husain | Independent; co-teaches the AI evals course | Not a PM, but the best-known voice on evals: ask for a rubric check on missions 1 and 2 | No, check |
+
+### Tier 3: the strongest names, low odds
+
+Employees of AI labs often cannot take paid outside work. Ask for one unpaid read of the answer key or an introduction to someone on their team.
+
+| Name | Role as last known | Why them | Confirmed today |
+|---|---|---|---|
+| Dianne Penn | Head of Product, AI research and labs, Anthropic | Publicly says "evals are the new PRDs" | Yes (podcast summary) |
+| Amol Avasare | Product, Anthropic | Has spoken publicly about Anthropic PM hiring | Partly |
+| Cat Wu | Product, Claude Code, Anthropic | Agent product, fits case 02 | No, check |
+| Tara Seshan | Product, OpenAI | Has spoken publicly about core PM skill in AI | Partly |
+| Logan Kilpatrick | Product lead, Google AI Studio | Very responsive in public | No, check |
+| Geoff Charles | Product leadership, Ramp | The Ramp example; known for product velocity writing | No, check |
+
+### Tracking
+
+| Name | Asked on | Reply | Agreed to be listed |
+|---|---|---|---|
+| | | | |
