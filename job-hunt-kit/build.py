@@ -272,6 +272,10 @@ def index():
 <ul><li>All of case 01: grader calibration, the ship decision, case study export</li><li>The playground as a file you keep and run offline</li><li>12 Claude skills that repeat the steps on your own product or a target company</li></ul>
 {buy("Get full access")}
 <p class="note">One payment. Refund within 14 days if it is not useful. Cases marked in development are not included yet.</p></div>
+<div><div class="meta">Reviewed &middot; <span class="status dev">In development</span></div><div class="price">$89</div><div class="meta" style="margin-top:8px">Planned price, per case</div>
+<ul><li>A product leader who has hired AI PMs reads your finished case study</li><li>Written feedback on your calls and your reasoning, scored against the case rubric</li><li>What a hiring panel would push on, and one thing to fix first</li></ul>
+<a class="btn ghost" href="/voted/review.html">I would pay for this</a>
+<p class="note">Not for sale yet and no reviewers are signed up. Your click tells us whether to build it. No sign up, no payment.</p></div>
 </div>
 </section>
 """
@@ -348,6 +352,17 @@ def voted_page(c):
 """
     return page("Vote counted | AI PM Playground", "Thanks for voting.", body, f"voted/{c['id']}.html")
 
+def review_page():
+    body = """
+<section class="case-head" style="grid-template-columns:1fr"><div>
+<div class="meta">Interest counted</div>
+<h1>Noted. Reviewed cases move up the list.</h1>
+<p class="lead">If enough people ask, we will sign up product leaders who have hired AI PMs and open reviews, starting with case 01. Nothing was collected about you beyond an anonymous page view.</p>
+<div class="cta" style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="/playground.html">Play case 01 free</a><a class="btn ghost" href="/#cases">Back to the cases</a></div>
+</div></section>
+"""
+    return page("Interest counted | AI PM Playground", "Thanks.", body, "voted/review.html")
+
 def main():
     (SITE / "case").mkdir(parents=True, exist_ok=True)
     (SITE / "voted").mkdir(parents=True, exist_ok=True)
@@ -359,6 +374,7 @@ def main():
         urls.append(f"case/{c['id']}.html")
         if c["status"] != "live":
             (SITE / "voted" / f"{c['id']}.html").write_text(voted_page(c))
+    (SITE / "voted" / "review.html").write_text(review_page())
     urls.append("playground.html")
     (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f"<url><loc>{BASE}/{u}</loc></url>" for u in urls) + "</urlset>\n")
     (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /voted/\nSitemap: {BASE}/sitemap.xml\n")
