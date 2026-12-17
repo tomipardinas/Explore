@@ -75,12 +75,55 @@ CASES = [
                 ("Set the budget", "Write the cost and latency guardrails the team ships against.", "")]),
 ]
 
+# Reported interview questions, per case: (question as paraphrased, company or None, source name, source URL).
+# Every entry is second-hand: a third-party site says candidates reported it. See research/interview-questions.md.
+NE = ("Northeastern University careers guide, Jun 2026", "https://careers.northeastern.edu/blog/2026/06/11/ai-product-manager-interview-questions-2026-guide/")
+KORE = ("KORE1, 2026", "https://www.kore1.com/ai-product-manager-interview-questions-2026/")
+IGO = ("IGotAnOffer", "https://igotanoffer.com/en/advice/ai-product-manager-interview")
+CROSS = ("Crosschq", "https://www.crosschq.com/blog/ai-product-manager-interview-questions")
+REPORTED = {
+    "reply-draft": [
+        ("How would you validate an AI model before launch?", "OpenAI", "productinterview.com", "https://productinterview.com/roles/ai-pm-interview/"),
+        ("How do you balance speed with safety? What would make you delay a launch under executive pressure?", "OpenAI", *NE),
+        ("How would you ship a new capability safely, for example a staged rollout or evals that gate the launch?", "Anthropic", "Orava", "https://www.getorava.com/interview-guides/product-manager-anthropic"),
+        ("Design an AI feature, with its success metrics, eval set and guardrails.", "Meta", "Lenny's Newsletter", "https://www.lennysnewsletter.com/p/building-ai-product-sense-part-2"),
+        ("How would you detect and reduce hallucinations of an LLM feature in production?", None, *KORE),
+        ("Walk me through your eval harness, offline and online.", None, *KORE),
+        ("Lead a launch decision when evals show a 60% pass rate on critical safety checks.", None, *KORE),
+    ],
+    "refund-agent": [
+        ("Walk through an AI agent you took from problem to production, and how you evaluated it.", "Glean", "PracHub", "https://prachub.com/interview-guide/glean-product-manager-interview-guide"),
+        ("How would you evaluate an AI agent product?", "Anthropic", "Interview Query", "https://www.interviewquery.com/guides/anthropic-product-manager"),
+        ("Is AI the right solution here, or a traditional approach?", None, *CROSS),
+    ],
+    "model-upgrade": [
+        ("ChatGPT hallucinations increased 15% after a model update. What would you do?", "OpenAI", *NE),
+        ("What are your criteria for selecting a model?", None, *IGO),
+    ],
+    "ask-the-docs": [
+        ("How would you detect and reduce hallucinations of an LLM feature in production?", None, *KORE),
+        ("What is your understanding of retrieval-augmented generation?", None, *IGO),
+    ],
+    "metric-drop": [
+        ("ChatGPT hallucinations increased 15% after a model update. What would you do?", "OpenAI", *NE),
+        ("Daily active users changed. How would you analyse it?", "Anthropic", "Interview Query", "https://www.interviewquery.com/guides/anthropic-product-manager"),
+        ("A launched model is underperforming. How do you triage it?", None, *IGO),
+    ],
+    "cost-crunch": [
+        ("What are your criteria for selecting a model?", None, *IGO),
+        ("Accuracy or shipping faster: how do you choose?", None, *CROSS),
+    ],
+}
+for _c in CASES:
+    _c["companies"] = sorted({r[1] for r in REPORTED.get(_c["id"], []) if r[1]})
+SOURCING = "Reported by candidates through the linked third-party sites and paraphrased here. We have not verified them with the companies named, and those companies have no connection to this product."
+
 # Reviewers. Add a person ONLY after they have agreed in writing to be listed with this name, role and company.
 # Company names appear as text. Do not add company logos: a logo implies the company endorses the product.
 # Example: dict(name="Full Name", role="Group PM, AI", company="Company", note="Has hired AI PMs since 2023", url="https://linkedin.com/in/...")
 REVIEWERS = []
 
-LENSES = [("skill", "Skill to build", "skills"), ("question", "Interview question", "questions"), ("product", "Type of product", "product")]
+LENSES = [("skill", "Skill to build", "skills"), ("question", "Interview question", "questions"), ("product", "Type of product", "product"), ("company", "Company (as reported)", "companies")]
 
 FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">'
 
@@ -168,6 +211,8 @@ footer{border-top:1px solid var(--rule);padding:22px 0 48px;font-size:13.5px;col
 .steps li{display:grid;grid-template-columns:44px 1fr auto;gap:14px;padding:16px 0;border-bottom:1px solid var(--rule);align-items:baseline}
 .steps b{font:700 18px var(--display)}
 .steps p{margin:4px 0 0;color:var(--mute);font-size:15px}
+.rep{font:500 11.5px/1.5 var(--mono);text-transform:uppercase;letter-spacing:.04em;color:var(--mute);margin:10px 0 0}
+.steps a{color:inherit}
 @media (max-width:820px){.hero,.case-head{grid-template-columns:minmax(0,1fr);gap:30px}.offer>div+div{border-left:0;border-top:1.5px solid var(--ink)}.nav nav a.opt{display:none}.steps li{grid-template-columns:32px 1fr}.steps li .chip{grid-column:2;justify-self:start}}
 @media (max-width:480px){.hero .exhibit,.case-head .exhibit{font-size:12px !important;padding:14px 12px !important}}
 @media (prefers-reduced-motion:no-preference){.btn,.case .exhibit{transition:background .12s,border-color .12s}}
@@ -214,13 +259,14 @@ def buy(label, cls="btn"):
 def card(c):
     tags = "".join(f'<span class="chip">{e(s)}</span>' for s in c["skills"])
     st = '<span class="status live">Play free</span>' if c["status"] == "live" else '<span class="status dev">In development</span>'
-    data = json.dumps({"skill": c["skills"], "question": c["questions"], "product": [c["product"]]})
+    data = json.dumps({"skill": c["skills"], "question": c["questions"], "product": [c["product"]], "company": c["companies"]})
     return f"""<a class="case" href="/case/{c['id']}.html" data-f='{e(data)}'>
 <div class="row"><span class="meta">Case {c['n']} &middot; {e(c['product'])}</span>{st}</div>
 <pre class="exhibit">{c['exhibit']}</pre>
 <h3>{e(c['title'])}</h3>
 <p>{e(c['one'])}</p>
 <div class="foot">{tags}<span class="chip">{c['time']}</span></div>
+{f'<p class="rep">Questions reported at {e(", ".join(c["companies"]))}</p>' if c["companies"] else ""}
 </a>"""
 
 def reviewers_section():
@@ -247,7 +293,7 @@ def index():
 <div>
 <div class="meta">Practice cases for product managers moving into AI</div>
 <h1 style="margin-top:14px">Do the AI PM job on a realistic case before you interview for it.</h1>
-<p>Each case hands you what an AI PM actually gets: model outputs, a policy, a deadline. You make the calls, compare them with an experienced reviewer, and leave with a case study and a way to answer the interview question behind it.</p>
+<p>Each case hands you what an AI PM actually gets: model outputs, a policy, a deadline. You make the calls, compare them with an experienced reviewer, and leave with a case study and a way to answer the interview questions behind it. Every case lists questions candidates have reported from AI PM interviews, each with its source.</p>
 <div class="cta"><a class="btn" href="/playground.html">Play case 01 free</a><a class="btn ghost" href="#cases">Browse the cases</a></div>
 </div>
 <div>
@@ -261,6 +307,7 @@ def index():
 <div class="finder-top"><h2>What do you want to practise?</h2><div><span class="meta" style="margin-right:10px">Browse by</span><span class="lenses" role="group" aria-label="Browse by">{lens_buttons}</span></div></div>
 <div class="values" id="values"></div>
 <p class="count" id="count"></p>
+<p class="note" id="srcnote" hidden>{SOURCING} Each case page links the source for every question.</p>
 </section>
 <section class="grid" id="grid">
 {''.join(card(c) for c in CASES)}
@@ -309,6 +356,7 @@ function draw(){
     var f = JSON.parse(c.dataset.f), ok = value === null || f[lens].indexOf(value) >= 0;
     c.hidden = !ok; if (ok) shown++;
   });
+  document.getElementById("srcnote").hidden = lens !== "company";
   document.getElementById("count").textContent = shown + (shown === 1 ? " case" : " cases") + (value ? " for: " + value : "");
 }
 document.querySelector(".lenses").addEventListener("click", function(ev){
@@ -336,6 +384,8 @@ def case_page(c):
         st = '<span class="status dev">In development</span>'
         heading = "What you will do"
     qs = "".join(f"<div>{e(q)}</div>" for q in c["questions"])
+    rows = "".join(f'<li><span class="num">{i:02d}</span><div><b>{e(q)}</b><p>{("Reported at " + e(co) + ". ") if co else "Reported by candidates, company not named. "}Source: <a href="{u}" rel="noopener nofollow">{e(sn)}</a></p></div><span></span></li>' for i, (q, co, sn, u) in enumerate(REPORTED.get(c["id"], []), 1))
+    reported = f'<section class="band" id="reported"><div class="meta">Reported interview questions this case prepares you for</div><ol class="steps">{rows}</ol><p class="note">{SOURCING}</p></section>' if rows else ""
     body = f"""
 <section class="case-head">
 <div>
@@ -354,6 +404,7 @@ def case_page(c):
 <div><div class="meta" style="margin-bottom:10px">From the case</div><pre class="exhibit" style="border-color:var(--ink);box-shadow:6px 6px 0 var(--ink);font-size:14px;padding:20px 22px">{c['exhibit']}</pre></div>
 </section>
 <section class="band"><div class="meta">{heading}</div><ol class="steps">{steps}</ol></section>
+{reported}
 """
     return page(f"{c['title']} | AI PM Playground", c["one"], body, f"case/{c['id']}.html")
 

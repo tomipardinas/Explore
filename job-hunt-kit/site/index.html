@@ -23,7 +23,7 @@
 <div>
 <div class="meta">Practice cases for product managers moving into AI</div>
 <h1 style="margin-top:14px">Do the AI PM job on a realistic case before you interview for it.</h1>
-<p>Each case hands you what an AI PM actually gets: model outputs, a policy, a deadline. You make the calls, compare them with an experienced reviewer, and leave with a case study and a way to answer the interview question behind it.</p>
+<p>Each case hands you what an AI PM actually gets: model outputs, a policy, a deadline. You make the calls, compare them with an experienced reviewer, and leave with a case study and a way to answer the interview questions behind it. Every case lists questions candidates have reported from AI PM interviews, each with its source.</p>
 <div class="cta"><a class="btn" href="/playground.html">Play case 01 free</a><a class="btn ghost" href="#cases">Browse the cases</a></div>
 </div>
 <div>
@@ -36,12 +36,13 @@ POLICY  After 7 days: credit only.</pre>
 </section>
 
 <section class="finder" id="cases">
-<div class="finder-top"><h2>What do you want to practise?</h2><div><span class="meta" style="margin-right:10px">Browse by</span><span class="lenses" role="group" aria-label="Browse by"><button type="button" data-lens="skill" aria-pressed="true">Skill to build</button><button type="button" data-lens="question" aria-pressed="false">Interview question</button><button type="button" data-lens="product" aria-pressed="false">Type of product</button></span></div></div>
+<div class="finder-top"><h2>What do you want to practise?</h2><div><span class="meta" style="margin-right:10px">Browse by</span><span class="lenses" role="group" aria-label="Browse by"><button type="button" data-lens="skill" aria-pressed="true">Skill to build</button><button type="button" data-lens="question" aria-pressed="false">Interview question</button><button type="button" data-lens="product" aria-pressed="false">Type of product</button><button type="button" data-lens="company" aria-pressed="false">Company (as reported)</button></span></div></div>
 <div class="values" id="values"></div>
 <p class="count" id="count"></p>
+<p class="note" id="srcnote" hidden>Reported by candidates through the linked third-party sites and paraphrased here. We have not verified them with the companies named, and those companies have no connection to this product. Each case page links the source for every question.</p>
 </section>
 <section class="grid" id="grid">
-<a class="case" href="/case/reply-draft.html" data-f='{&quot;skill&quot;: [&quot;Error analysis&quot;, &quot;Evals and graders&quot;, &quot;Launch decisions&quot;], &quot;question&quot;: [&quot;How bad is the hallucination problem?&quot;, &quot;Can you trust your evals?&quot;, &quot;Is it good enough to launch?&quot;], &quot;product&quot;: [&quot;LLM feature in a product&quot;]}'>
+<a class="case" href="/case/reply-draft.html" data-f='{&quot;skill&quot;: [&quot;Error analysis&quot;, &quot;Evals and graders&quot;, &quot;Launch decisions&quot;], &quot;question&quot;: [&quot;How bad is the hallucination problem?&quot;, &quot;Can you trust your evals?&quot;, &quot;Is it good enough to launch?&quot;], &quot;product&quot;: [&quot;LLM feature in a product&quot;], &quot;company&quot;: [&quot;Anthropic&quot;, &quot;Meta&quot;, &quot;OpenAI&quot;]}'>
 <div class="row"><span class="meta">Case 01 &middot; LLM feature in a product</span><span class="status live">Play free</span></div>
 <pre class="exhibit">TICKET  Box came 12 days ago. No salmon.
 DRAFT   I've issued a <mark>full refund</mark>.
@@ -49,7 +50,8 @@ POLICY  After 7 days: credit only.</pre>
 <h3>The team wants to ship Friday</h3>
 <p>A model drafts customer support replies. The demo looked great. Read what it really wrote and decide whether it ships.</p>
 <div class="foot"><span class="chip">Error analysis</span><span class="chip">Evals and graders</span><span class="chip">Launch decisions</span><span class="chip">60 min</span></div>
-</a><a class="case" href="/case/refund-agent.html" data-f='{&quot;skill&quot;: [&quot;Agent design&quot;, &quot;Error analysis&quot;, &quot;Launch decisions&quot;], &quot;question&quot;: [&quot;Agent or workflow?&quot;, &quot;Is it good enough to launch?&quot;], &quot;product&quot;: [&quot;AI agent that takes actions&quot;]}'>
+<p class="rep">Questions reported at Anthropic, Meta, OpenAI</p>
+</a><a class="case" href="/case/refund-agent.html" data-f='{&quot;skill&quot;: [&quot;Agent design&quot;, &quot;Error analysis&quot;, &quot;Launch decisions&quot;], &quot;question&quot;: [&quot;Agent or workflow?&quot;, &quot;Is it good enough to launch?&quot;], &quot;product&quot;: [&quot;AI agent that takes actions&quot;], &quot;company&quot;: [&quot;Anthropic&quot;, &quot;Glean&quot;]}'>
 <div class="row"><span class="meta">Case 02 &middot; AI agent that takes actions</span><span class="status dev">In development</span></div>
 <pre class="exhibit">&rarr; lookup_order(#48213)      ok
 &rarr; check_policy("refund")    ok
@@ -58,7 +60,8 @@ POLICY  After 7 days: credit only.</pre>
 <h3>The agent refunded $212 on its own</h3>
 <p>A support agent can look up orders, check policy and issue refunds. It works in testing. Decide how much it may do without a person.</p>
 <div class="foot"><span class="chip">Agent design</span><span class="chip">Error analysis</span><span class="chip">Launch decisions</span><span class="chip">60 min</span></div>
-</a><a class="case" href="/case/model-upgrade.html" data-f='{&quot;skill&quot;: [&quot;Evals and graders&quot;, &quot;Launch decisions&quot;], &quot;question&quot;: [&quot;Should we ship the new model?&quot;, &quot;Can you trust your evals?&quot;], &quot;product&quot;: [&quot;Model release at an AI lab&quot;]}'>
+<p class="rep">Questions reported at Anthropic, Glean</p>
+</a><a class="case" href="/case/model-upgrade.html" data-f='{&quot;skill&quot;: [&quot;Evals and graders&quot;, &quot;Launch decisions&quot;], &quot;question&quot;: [&quot;Should we ship the new model?&quot;, &quot;Can you trust your evals?&quot;], &quot;product&quot;: [&quot;Model release at an AI lab&quot;], &quot;company&quot;: [&quot;OpenAI&quot;]}'>
 <div class="row"><span class="meta">Case 03 &middot; Model release at an AI lab</span><span class="status dev">In development</span></div>
 <pre class="exhibit">             v4     v4.1
 benchmark    81.2   86.9  &#9650;
@@ -67,7 +70,8 @@ refusals     3%     <mark>9%</mark>    &#9660;</pre>
 <h3>The new model wins the benchmark and loses your evals</h3>
 <p>You own a model release. The candidate beats the current model on public benchmarks and regresses on three customer workloads.</p>
 <div class="foot"><span class="chip">Evals and graders</span><span class="chip">Launch decisions</span><span class="chip">45 min</span></div>
-</a><a class="case" href="/case/ask-the-docs.html" data-f='{&quot;skill&quot;: [&quot;Error analysis&quot;, &quot;Evals and graders&quot;], &quot;question&quot;: [&quot;How bad is the hallucination problem?&quot;, &quot;Can you trust your evals?&quot;], &quot;product&quot;: [&quot;Document Q&amp;A (retrieval)&quot;]}'>
+<p class="rep">Questions reported at OpenAI</p>
+</a><a class="case" href="/case/ask-the-docs.html" data-f='{&quot;skill&quot;: [&quot;Error analysis&quot;, &quot;Evals and graders&quot;], &quot;question&quot;: [&quot;How bad is the hallucination problem?&quot;, &quot;Can you trust your evals?&quot;], &quot;product&quot;: [&quot;Document Q&amp;A (retrieval)&quot;], &quot;company&quot;: []}'>
 <div class="row"><span class="meta">Case 04 &middot; Document Q&amp;A (retrieval)</span><span class="status dev">In development</span></div>
 <pre class="exhibit">Q    Can contractors expense travel?
 A    Yes, up to $500 per trip <mark>[HR-12]</mark>
@@ -75,7 +79,8 @@ SRC  HR-12 covers employees only.</pre>
 <h3>It cited the right document for the wrong answer</h3>
 <p>An assistant answers employee questions from company policy documents and cites its sources. Some citations do not say what the answer says.</p>
 <div class="foot"><span class="chip">Error analysis</span><span class="chip">Evals and graders</span><span class="chip">45 min</span></div>
-</a><a class="case" href="/case/metric-drop.html" data-f='{&quot;skill&quot;: [&quot;Monitoring&quot;, &quot;Error analysis&quot;], &quot;question&quot;: [&quot;A metric dropped. Why?&quot;], &quot;product&quot;: [&quot;AI feature already live&quot;]}'>
+
+</a><a class="case" href="/case/metric-drop.html" data-f='{&quot;skill&quot;: [&quot;Monitoring&quot;, &quot;Error analysis&quot;], &quot;question&quot;: [&quot;A metric dropped. Why?&quot;], &quot;product&quot;: [&quot;AI feature already live&quot;], &quot;company&quot;: [&quot;Anthropic&quot;, &quot;OpenAI&quot;]}'>
 <div class="row"><span class="meta">Case 05 &middot; AI feature already live</span><span class="status dev">In development</span></div>
 <pre class="exhibit">thumbs up   Mon 71%   Tue 70%   Wed <mark>63%</mark>
 prompt v7 shipped Wed 09:14
@@ -83,7 +88,8 @@ offline evals: all passing</pre>
 <h3>Thumbs up fell eight points on Wednesday</h3>
 <p>An AI summary feature has been live for months. Satisfaction dropped after a prompt change that passed every offline check.</p>
 <div class="foot"><span class="chip">Monitoring</span><span class="chip">Error analysis</span><span class="chip">40 min</span></div>
-</a><a class="case" href="/case/cost-crunch.html" data-f='{&quot;skill&quot;: [&quot;Cost and latency&quot;, &quot;Launch decisions&quot;], &quot;question&quot;: [&quot;How do you cut cost without losing quality?&quot;], &quot;product&quot;: [&quot;AI platform and costs&quot;]}'>
+<p class="rep">Questions reported at Anthropic, OpenAI</p>
+</a><a class="case" href="/case/cost-crunch.html" data-f='{&quot;skill&quot;: [&quot;Cost and latency&quot;, &quot;Launch decisions&quot;], &quot;question&quot;: [&quot;How do you cut cost without losing quality?&quot;], &quot;product&quot;: [&quot;AI platform and costs&quot;], &quot;company&quot;: []}'>
 <div class="row"><span class="meta">Case 06 &middot; AI platform and costs</span><span class="status dev">In development</span></div>
 <pre class="exhibit">requests/day   40k  &rarr; 44k
 cost/day       $310 &rarr; <mark>$1,040</mark>
@@ -91,6 +97,7 @@ p95 latency    2.1s &rarr; 6.8s</pre>
 <h3>The inference bill tripled in a month</h3>
 <p>Usage is up ten percent and cost is up three times. Finance wants a plan by Friday and nobody wants quality to drop.</p>
 <div class="foot"><span class="chip">Cost and latency</span><span class="chip">Launch decisions</span><span class="chip">40 min</span></div>
+
 </a>
 </section>
 
@@ -126,7 +133,7 @@ p95 latency    2.1s &rarr; 6.8s</pre>
 <footer>An independent product. The companies and data in every case are fictional and written for the exercise. No live model is called.</footer>
 </div>
 <script>
-var VALUES = {"skill": ["Error analysis", "Evals and graders", "Launch decisions", "Agent design", "Monitoring", "Cost and latency"], "question": ["How bad is the hallucination problem?", "Can you trust your evals?", "Is it good enough to launch?", "Agent or workflow?", "Should we ship the new model?", "A metric dropped. Why?", "How do you cut cost without losing quality?"], "product": ["LLM feature in a product", "AI agent that takes actions", "Model release at an AI lab", "Document Q&A (retrieval)", "AI feature already live", "AI platform and costs"]};
+var VALUES = {"skill": ["Error analysis", "Evals and graders", "Launch decisions", "Agent design", "Monitoring", "Cost and latency"], "question": ["How bad is the hallucination problem?", "Can you trust your evals?", "Is it good enough to launch?", "Agent or workflow?", "Should we ship the new model?", "A metric dropped. Why?", "How do you cut cost without losing quality?"], "product": ["LLM feature in a product", "AI agent that takes actions", "Model release at an AI lab", "Document Q&A (retrieval)", "AI feature already live", "AI platform and costs"], "company": ["Anthropic", "Meta", "OpenAI", "Glean"]};
 var lens = "skill", value = null;
 var cards = [].slice.call(document.querySelectorAll(".case"));
 function draw(){
@@ -139,6 +146,7 @@ function draw(){
     var f = JSON.parse(c.dataset.f), ok = value === null || f[lens].indexOf(value) >= 0;
     c.hidden = !ok; if (ok) shown++;
   });
+  document.getElementById("srcnote").hidden = lens !== "company";
   document.getElementById("count").textContent = shown + (shown === 1 ? " case" : " cases") + (value ? " for: " + value : "");
 }
 document.querySelector(".lenses").addEventListener("click", function(ev){
