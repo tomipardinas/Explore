@@ -75,6 +75,11 @@ CASES = [
                 ("Set the budget", "Write the cost and latency guardrails the team ships against.", "")]),
 ]
 
+# Reviewers. Add a person ONLY after they have agreed in writing to be listed with this name, role and company.
+# Company names appear as text. Do not add company logos: a logo implies the company endorses the product.
+# Example: dict(name="Full Name", role="Group PM, AI", company="Company", note="Has hired AI PMs since 2023", url="https://linkedin.com/in/...")
+REVIEWERS = []
+
 LENSES = [("skill", "Skill to build", "skills"), ("question", "Interview question", "questions"), ("product", "Type of product", "product")]
 
 FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">'
@@ -218,6 +223,16 @@ def card(c):
 <div class="foot">{tags}<span class="chip">{c['time']}</span></div>
 </a>"""
 
+def reviewers_section():
+    if not REVIEWERS:
+        return ""
+    rows = "".join(f'<li><span class="num">{i:02d}</span><div><b>{r["name"]}</b><p>{r["role"]}, {r["company"]}. {r.get("note","")}</p></div>' + (f'<a class="chip" href="{r["url"]}" rel="noopener">Profile</a>' if r.get("url") else "<span></span>") + "</li>" for i, r in enumerate(REVIEWERS, 1))
+    return f"""<section class="band" id="reviewers"><div class="meta">Who reviews</div>
+<h2 style="margin-top:10px">Named product leaders, not anonymous graders.</h2>
+<p style="color:var(--mute);max-width:40em">Every reviewer has shipped AI products and has interviewed or hired PMs. Each is listed with their consent, under their own name. They review in a personal capacity; their employers are not involved.</p>
+<ol class="steps">{rows}</ol></section>
+"""
+
 def index():
     values = {key: [] for key, _, _ in LENSES}
     for c in CASES:
@@ -261,6 +276,7 @@ def index():
 </div>
 </section>
 
+{reviewers_section()}
 <section class="band" id="access">
 <div class="meta">Access</div>
 <h2 style="margin-top:10px">Start free. Pay when you want the whole case.</h2>
@@ -273,7 +289,7 @@ def index():
 {buy("Get full access")}
 <p class="note">One payment. Refund within 14 days if it is not useful. Cases marked in development are not included yet.</p></div>
 <div><div class="meta">Reviewed &middot; <span class="status dev">In development</span></div><div class="price">$89</div><div class="meta" style="margin-top:8px">Planned price, per case</div>
-<ul><li>A product leader who has hired AI PMs reads your finished case study</li><li>Written feedback on your calls and your reasoning, scored against the case rubric</li><li>What a hiring panel would push on, and one thing to fix first</li></ul>
+<ul><li>A named product leader reads your finished case study: people who ship AI products at AI labs, large technology companies and leading venture-backed startups, and who have hired PMs</li><li>Written feedback on your calls and your reasoning, scored against the case rubric</li><li>What a hiring panel would push on, and one thing to fix first</li></ul>
 <a class="btn ghost" href="/voted/review.html">I would pay for this</a>
 <p class="note">Not for sale yet and no reviewers are signed up. Your click tells us whether to build it. No sign up, no payment.</p></div>
 </div>
