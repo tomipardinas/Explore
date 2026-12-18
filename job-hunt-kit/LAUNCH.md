@@ -8,7 +8,7 @@ Goal: 10 USD net before 31 Dec 2026. At 19 USD on Gumroad (10% + 0.50 fee) one s
 - **Their problem**: everyone says "build a project to show AI skills". Doing that alone is hard, and the alternatives are free templates with nothing to practise on, or courses costing hundreds to thousands of dollars.
 - **Product**: AI PM Playground. A hands-on practice project in the browser. You are the PM for an AI feature and make the calls: find the failures in real-looking outputs, calibrate a grader, set gates, ship or hold. You are scored against an experienced reviewer and export a case study. The download adds Claude skills that repeat the same steps on your own product.
 - **Free hook**: Mission 1 at https://pm-job-hunt-kit.vercel.app/playground.html
-- **Credibility**: every mission is anchored to a commonly reported AI PM interview question, with an answer outline in the debrief. Question wording is our own paraphrase of recurring themes; we do not claim a question was asked at a named company, and we do not copy any site's question bank.
+- **Credibility**: every case page lists interview questions candidates have reported, each with a link to the site that reported it and, where the site names one, the company (OpenAI, Anthropic, Meta, Glean). These are second-hand reports, paraphrased, not verified with the companies; say "reported", never "confirmed". The answer key is not yet reviewed by a practitioner, so do not describe it as an expert's until a named reviewer signs off (see `REVIEWERS.md`).
 - **Do not compete on**: number of skills or templates (free libraries with hundreds exist), or on being a course.
 - **Later, if this sells**: more scenarios (an agent, a retrieval feature, a recommendation model) are the natural path to a higher priced bundle.
 
@@ -60,6 +60,20 @@ After publishing, the product link goes into `BUY_URL` at the top of `build.py` 
 
 First comment: https://pm-job-hunt-kit.vercel.app/playground.html
 
+### LinkedIn, question-led version (try this one first)
+
+> "ChatGPT hallucinations went up 15% after a model update. What would you do?"
+>
+> Candidates report being asked this in AI PM interviews. Most experienced PMs I know can talk about it. Few have ever done it: opened the outputs, found the failures, decided whether it ships.
+>
+> I am building practice cases for exactly that. Six so far, each tied to interview questions candidates have reported, with the source linked. The first one is playable: a model drafts support replies, the team wants to ship Friday, and you read 12 drafts and decide which should never reach a customer.
+>
+> Most people pass at least one that is fluent, friendly and wrong.
+>
+> Free, in the browser, no sign up. Link in the comments. Tell me your score, and which case I should build next.
+
+First comment: https://pm-job-hunt-kit.vercel.app
+
 ### Short version (X, Threads, Bluesky)
 
 > PMs moving into AI are told to "build a project". I built one you can play:
@@ -79,4 +93,4 @@ Lead with the free mission and ask people to share their catch rate. The score i
 
 ## 3. Tracking
 
-Gumroad emails the account address on each sale. The daily scheduled check totals those and reads page views from Vercel Web Analytics, including views of `/playground.html`.
+Gumroad emails the account address on each sale. The daily scheduled check totals those and reads page views from Vercel Web Analytics, including views of `/playground.html` and of the `/voted/` pages (votes for cases in development and interest in the reviewed tier).
