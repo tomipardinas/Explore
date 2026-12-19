@@ -52,7 +52,7 @@ After publishing, the product link goes into `BUY_URL` at the top of `build.py` 
 
 > The advice every PM gets about moving into AI is "build a project". Nobody says how.
 >
-> So I built the project. It is a small simulation: your team wants to ship an AI feature on Friday, and you are the PM. You read 12 drafts the model wrote, decide which ones should never reach a customer, and then see what an experienced reviewer caught that you missed.
+> So I built the project. It is a small simulation: your team wants to ship an AI feature on Friday, and you are the PM. You read 12 drafts the model wrote, decide which ones should never reach a customer, and then see which failures you missed and why they matter.
 >
 > Most people pass at least one draft that is fluent, friendly and wrong. That is the whole lesson of AI product work in fifteen minutes.
 >
@@ -78,7 +78,7 @@ First comment: https://pm-job-hunt-kit.vercel.app
 
 > PMs moving into AI are told to "build a project". I built one you can play:
 >
-> Your team wants to ship an AI feature Friday. Read 12 model outputs, catch the failures, compare with an expert reviewer.
+> Your team wants to ship an AI feature Friday. Read 12 model outputs, catch the failures, see which ones you missed.
 >
 > Free, 15 min, no sign up. What did you score?
 > https://pm-job-hunt-kit.vercel.app/playground.html
